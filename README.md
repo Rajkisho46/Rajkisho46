@@ -21,7 +21,7 @@
 <table>
   <tr>
     <td width="220" align="center" valign="middle">
-      <img src="assets/avatar.png" width="190" alt="Raj Kishore" />
+      <img src="avatar.png" width="190" alt="Raj Kishore" />
     </td>
     <td valign="middle">
 
