@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="avatar.png" width="100%" />
+<img src="avatar.png" width="50%" />
 
 <a href="https://github.com/Rajkisho46">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+useful+products+with+code;AI-powered+web+apps;Turning+ideas+into+clean+interfaces;Always+learning%2C+always+shipping" alt="Typing SVG" />
