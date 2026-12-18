@@ -151,32 +151,10 @@ I believe in learning by building, experimenting with new technologies and turni
 
 </div>
 
-### 📈 Contribution Activity
 
-<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajkisho46&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&radius=12&title_color=38BDF8&custom_title=Contribution%20Graph" width="100%" alt="Contribution Graph" />
 
-</div>
 
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<!-- Appears after you run the snake workflow once (see setup steps) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajkisho46/Rajkisho46/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajkisho46/Rajkisho46/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Rajkisho46/Rajkisho46/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
 
 ## 🤝 Let's Connect
 
