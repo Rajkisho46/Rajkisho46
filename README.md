@@ -4,7 +4,7 @@
   <tr>
     <td width="25%" align="center" valign="middle">
       <img
-        src="assets/avatar.png"
+        src="avatar.png"
         width="180"
         height="180"
         alt="Raj Kishore"
