@@ -1,26 +1,26 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
-
 <table>
   <tr>
-    <!-- Profile Photo: Left Side -->
-    <td width="25%" align="center">
+    <td width="25%" align="center" valign="middle">
       <img
-        src="avatar.png"
+        src="assets/avatar.png"
         width="180"
         height="180"
         alt="Raj Kishore"
       />
     </td>
-
-    <!-- Animated Header: Right Side -->
-    <td width="75%" align="center">
-      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Raj%20Kishore&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Web%20Enthusiast&descAlignY=58&descSize=20"
+    <td width="75%" align="center" valign="middle">
+      <img
+        src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Raj%20Kishore&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Web%20Enthusiast&descAlignY=58&descSize=20"
         width="100%"
-        alt="Raj Kishore - Developer">
+        alt="Raj Kishore - Developer"
+      />
     </td>
   </tr>
 </table>
+
+
 
 <a href="https://github.com/Rajkisho46">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+useful+products+with+code;AI-powered+web+apps;Turning+ideas+into+clean+interfaces;Always+learning%2C+always+shipping" alt="Typing SVG" />
