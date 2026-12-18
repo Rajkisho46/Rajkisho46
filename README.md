@@ -15,11 +15,9 @@
 
     <!-- Animated Header: Right Side -->
     <td width="75%" align="center">
-      <img
-        src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Raj%20Kishore&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Web%20Enthusiast&descAlignY=58&descSize=20"
+      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Raj%20Kishore&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Web%20Enthusiast&descAlignY=58&descSize=20"
         width="100%"
-        alt="Raj Kishore - Developer"
-      />
+        alt="Raj Kishore - Developer">
     </td>
   </tr>
 </table>
