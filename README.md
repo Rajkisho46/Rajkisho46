@@ -125,7 +125,6 @@ I'm a developer who enjoys building practical, user-focused applications, from c
 
 <br/>
 
-<img width="68%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rajkisho46&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
 
 </div>
 
