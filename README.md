@@ -23,13 +23,22 @@
     </td>
     <td valign="middle">
 
-I'm a developer who enjoys building practical, user-focused applications, from clean front-ends to AI-powered tools that solve real problems.
+## 👨‍💻 About Me
 
-- 🔭 Currently building: **[jan-drishti-ai](https://github.com/Rajkisho46/jan-drishti-ai)** and **[swasthya-triage](https://github.com/Rajkisho46/swasthya-triage)**
-- 🌱 Currently learning: *(add your focus, e.g. System Design, Next.js, LLM apps)*
-- 📍 Based in: *(add your city / country)*
-- 💬 Ask me about: *(e.g. JavaScript, TypeScript, React, UI design)*
-- ⚡ Fun fact: *(add something memorable)*
+Hi! I'm **Raj Kishore Mallick**, a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
+
+I'm passionate about software development, artificial intelligence, and building practical applications that solve real-world problems.
+
+- 🎓 Pursuing B.Tech in CSE (AI & ML)
+- 💻 Programming: Python, C and Java (Basic)
+- 🚀 Building AI-powered applications and full-stack projects
+- 🩺 Working on **Swasthya Triage**, a multimodal healthcare triage assistant
+- 🌐 Exploring Artificial Intelligence, Machine Learning and Web Development
+- 🌱 Currently learning: AI/ML and Full-Stack Development
+- 📍 Based in: Odisha, India
+- 🎯 Career goal: Become a skilled software engineer and AI developer
+
+I believe in learning by building, experimenting with new technologies and turning ideas into working products.
 
 </td>
   </tr>
@@ -169,10 +178,19 @@ I'm a developer who enjoys building practical, user-focused applications, from c
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://twitter.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/raj-undefined-44456241a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:kingdevil44597@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/Rajkisho46">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>
 
